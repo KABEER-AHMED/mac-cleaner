@@ -1,0 +1,12 @@
+{
+  "name": "mac-cleaner",
+  "description": "See what takes up space on your Mac, from inside Claude",
+  "owner": { "name": "KABEER-AHMED", "url": "https://github.com/KABEER-AHMED" },
+  "plugins": [
+    {
+      "name": "mac-cleaner",
+      "source": "./plugin",
+      "description": "Read-only storage questions for Claude: disk space, folder sizes, new and large files, clean-up suggestions, folder access"
+    }
+  ]
+}

@@ -21,12 +21,16 @@ let package = Package(
         ]),
         // Read-only command line probe used for checking results. Cannot delete.
         .executableTarget(name: "mcprobe", dependencies: ["CleanerCore", "ScanKit"]),
+        // Read-only MCP server, so Claude can ask about storage. Has no way to remove anything.
+        .target(name: "MCPKit", dependencies: ["CleanerCore", "ScanKit", "RulesKit", "InventoryKit"]),
+        .executableTarget(name: "mac-cleaner-mcp", dependencies: ["MCPKit"]),
         // Render screens with made-up data to PNG, for checking looks without opening the app.
         .executableTarget(name: "snapmain", dependencies: ["CleanerCore", "UICore", "UIMain"]),
         .executableTarget(name: "snaplists", dependencies: ["CleanerCore", "UICore", "UILists"]),
         .testTarget(name: "CleanerCoreTests", dependencies: ["CleanerCore"]),
         .testTarget(name: "ScanKitTests", dependencies: ["CleanerCore", "ScanKit"]),
         .testTarget(name: "RulesKitTests", dependencies: ["CleanerCore", "RulesKit"]),
+        .testTarget(name: "MCPKitTests", dependencies: ["CleanerCore", "MCPKit"]),
         .testTarget(name: "AppModelTests", dependencies: ["CleanerCore", "UICore", "UIMain"]),
         .testTarget(name: "InventoryKitTests", dependencies: ["CleanerCore", "InventoryKit"]),
     ]

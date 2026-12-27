@@ -1,0 +1,9 @@
+{
+  "name": "mac-cleaner",
+  "version": "1.0.0",
+  "description": "Read-only storage questions for Claude: disk space, folder sizes, new and large files, clean-up suggestions, folder access",
+  "author": { "name": "KABEER-AHMED", "url": "https://github.com/KABEER-AHMED" },
+  "homepage": "https://github.com/KABEER-AHMED/mac-cleaner",
+  "repository": "https://github.com/KABEER-AHMED/mac-cleaner",
+  "keywords": ["macos", "storage", "disk-space", "mcp"]
+}
