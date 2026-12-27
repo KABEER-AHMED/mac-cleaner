@@ -100,7 +100,6 @@ the app, which lists every path and asks first.
    ```sh
    git clone https://github.com/KABEER-AHMED/mac-cleaner.git
    cd mac-cleaner
-   git switch mcp-plugin        # until this branch is merged into main
    scripts/install-mcp.sh
    ```
 2. In Claude Code, add the plugin from that folder. It then works in all your projects:
